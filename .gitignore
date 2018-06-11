@@ -9,3 +9,5 @@
 .tox
 .coverage
 .coverage.*
+config.bat
+node_modules

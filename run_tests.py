@@ -1,5 +1,6 @@
 #!/usr/bin/env python
 # coding=utf-8
+import utils.session
 import sys
 import os
 import warnings
